@@ -1,0 +1,66 @@
+RECREATE Picklist month_of_year__c (
+   label('Month of Year'),
+   active(true),
+   Picklistentry january__c(
+      value('January'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry february__c(
+      value('February'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry march__c(
+      value('March'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry april__c(
+      value('April'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry may__c(
+      value('May'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry june__c(
+      value('June'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry july__c(
+      value('July'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry august__c(
+      value('August'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry september__c(
+      value('September'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry october__c(
+      value('October'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry november__c(
+      value('November'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry december__c(
+      value('December'),
+      order(11),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

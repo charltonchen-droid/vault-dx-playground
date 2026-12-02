@@ -1,0 +1,21 @@
+RECREATE Picklist prj_role__c (
+   label('Project Role'),
+   active(true),
+   Picklistentry prj_project_manager__c(
+      value('Project Manager'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry prj_configuration_specialist__c(
+      value('Configuration Specialist'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry prj_functional_analyst__c(
+      value('Functional Analyst'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);
