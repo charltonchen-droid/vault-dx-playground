@@ -2911,6 +2911,11 @@ RECREATE Picklist color__c (
       order(581),
       active(true)
    ),
+   Picklistentry cc_white__c(
+      value('cc-white'),
+      order(582),
+      active(true)
+   ),
    system_managed(false),
    order_type('order_asc__sys')
 );
